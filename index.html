@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 10 – Arrepentimiento y perdón | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo {
+      background:#fff; border-left:5px solid #34495e;
+      padding:15px; margin-bottom:20px; font-style:italic
+    }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%;
+      padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none;
+      border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{
+      display:none; padding:15px; background:#fff;
+      border:2px solid #2980b9; border-radius:8px; margin-bottom:20px
+    }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 10: Arrepentimiento y perdón – Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    “Si confesamos nuestros pecados, Dios es fiel y justo para perdonar nuestros pecados y limpiarnos de todo mal”.<br/>
+    <strong>1 Juan 1:9</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')">
+      <span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón
+    </button>
+    <button class="boton" onclick="mostrarSeccion('explora')">
+      <span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra
+    </button>
+    <button class="boton" onclick="mostrarSeccion('aplica')">
+      <span class="color-dot dot-green"></span> APLICA – Examina tu relación con Dios
+    </button>
+    <button class="boton" onclick="mostrarSeccion('crea')">
+      <span class="color-dot dot-red"></span> CREA – Comparte y vive el perdón
+    </button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Cuando fallas delante de Dios, ¿te acercas a él con arrepentimiento y confianza en su perdón, o te alejas por vergüenza, culpa o desánimo? ¿Qué evidencia concreta ves de eso en tu vida?</p>
+    <p class="ejemplo">Ejemplo 1: “A veces me cuesta acercarme rápido a Dios cuando fallo, porque primero siento mucha vergüenza, pero sé que necesito correr a él y no esconderme”.</p>
+    <p class="ejemplo">Ejemplo 2: “He aprendido que cuando confieso sinceramente, Dios no me rechaza, sino que me da paz y esperanza para comenzar de nuevo”.</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a todo el grupo, a participar desde su asiento. Cada persona completa una frase breve: “El perdón de Dios significa para mí…” o “El arrepentimiento verdadero ocurre cuando…”. Todos participan en orden, con Biblia y folleto en mano, en un ambiente de respeto y reflexión.</p>
+    <p class="ejemplo">Ejemplo 1: “El perdón de Dios significa para mí una nueva oportunidad y la certeza de que su gracia es mayor que mi culpa”.</p>
+    <p class="ejemplo">Ejemplo 2: “El arrepentimiento verdadero ocurre cuando no solo me duele el pecado, sino que también decido apartarme de él”.</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Isaías 61:10<br/>
+      <span class="desarrollo">Este texto presenta la salvación como una vestidura dada por Dios. La justicia de Cristo cubre nuestra vergüenza espiritual y nos reviste de aceptación, alegría y dignidad delante del Señor.</span><br/>
+
+      Oseas 6<br/>
+      <span class="desarrollo">Dios llama a su pueblo a volver a él con sinceridad. No basta una emoción momentánea; el Señor desea un arrepentimiento profundo y una relación restaurada que produzca fidelidad y crecimiento espiritual.</span><br/>
+
+      Hechos 3:18, 19<br/>
+      <span class="desarrollo">Pedro muestra que el arrepentimiento abre el camino para el perdón y para tiempos de refrigerio. Volvernos a Dios no es solo reconocer el error, sino abrir el corazón para que él renueve nuestra vida.</span><br/>
+
+      Éxodo 34:1–10<br/>
+      <span class="desarrollo">Después del grave pecado del becerro de oro, Dios se revela como misericordioso, clemente y grande en amor. Este pasaje muestra que el perdón nace del carácter de Dios y de su deseo de restaurar a su pueblo.</span><br/>
+
+      Romanos 6:23<br/>
+      <span class="desarrollo">El pecado conduce a la muerte, pero Dios ofrece gratuitamente vida eterna en Cristo. Aquí se ve con claridad el contraste entre lo que merecemos y lo que recibimos por gracia.</span><br/>
+
+      Mateo 22:1–14<br/>
+      <span class="desarrollo">La parábola de la fiesta de bodas enseña que nadie puede presentarse delante de Dios con justicia propia. Solo el manto de justicia provisto por Cristo nos hace aptos para estar en su presencia.</span><br/>
+
+      1 Juan 1:9<br/>
+      <span class="desarrollo">Dios promete perdón y limpieza al que confiesa. No se trata solo de quitar culpa, sino de iniciar una obra de purificación y restauración en el corazón del creyente.</span><br/>
+
+      Apocalipsis 7:14<br/>
+      <span class="desarrollo">Los redimidos aparecen con vestiduras emblanquecidas en la sangre del Cordero. Esto recalca que la pureza espiritual del creyente no proviene de sí mismo, sino del sacrificio de Jesús.</span>
+    </p>
+    <p class="nota">Sugerencia: lean cada texto en voz alta y, después de cada lectura, pidan a una o dos personas que resuman la idea central con una palabra o frase breve como: “gracia”, “volver”, “refrigerio”, “misericordia”, “don”, “manto”, “limpieza”.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Qué te enseña Isaías 61:10 acerca de la justicia de Cristo y de nuestra necesidad de ser revestidos por él?</li>
+      <p class="ejemplo">Ejemplo 1: “Me enseña que por mí mismo no tengo con qué presentarme delante de Dios, pero Cristo me cubre con su justicia”.</p>
+      <p class="ejemplo">Ejemplo 2: “También veo que el perdón no solo quita culpa, sino que me viste de esperanza, gozo y aceptación delante del Señor”.</p>
+
+      <li>Según Oseas 6 y Hechos 3:18, 19, ¿qué diferencia hay entre sentir remordimiento y experimentar un arrepentimiento verdadero?</li>
+      <p class="ejemplo">Ejemplo 1: “El remordimiento solo lamenta las consecuencias, pero el arrepentimiento verdadero me lleva a volver a Dios y a dejar el pecado”.</p>
+      <p class="ejemplo">Ejemplo 2: “El verdadero arrepentimiento abre la puerta al perdón y al refrigerio espiritual, porque implica sinceridad y cambio de dirección”.</p>
+
+      <li>¿Qué revela Éxodo 34:1–10 acerca del carácter de Dios cuando su pueblo ha pecado gravemente?</li>
+      <p class="ejemplo">Ejemplo 1: “Revela que Dios es justo, pero también misericordioso y dispuesto a restaurar al que vuelve a él”.</p>
+      <p class="ejemplo">Ejemplo 2: “Me impresiona que aun después de una caída grande, Dios sigue llamando a su pueblo al arrepentimiento y al pacto”.</p>
+
+      <li>¿Cómo te ayuda Romanos 6:23 a valorar más profundamente el perdón de Dios?</li>
+      <p class="ejemplo">Ejemplo 1: “Me ayuda a recordar que el pecado es serio y merece muerte, pero Dios me ofrece gratuitamente vida en Cristo”.</p>
+      <p class="ejemplo">Ejemplo 2: “Ese contraste me hace valorar más la gracia, porque entiendo que no recibo lo que merezco, sino lo que Cristo ganó para mí”.</p>
+
+      <li>Según Mateo 22:1–14, 1 Juan 1:9 y Apocalipsis 7:14, ¿por qué no basta nuestra justicia propia y por qué necesitamos el manto de Cristo?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque mis propios esfuerzos no pueden limpiar mi pecado; solo la justicia de Cristo puede cubrirme y hacerme acepto ante Dios”.</p>
+      <p class="ejemplo">Ejemplo 2: “Necesito confesar, recibir perdón y vivir cada día revestido por Cristo, no confiando en mí mismo sino en su obra salvadora”.</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Actividad de compromiso</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué necesita hoy tu vida espiritual con más urgencia: escuchar la voz del Espíritu Santo, confesar un pecado, abandonar una práctica equivocada, aceptar el perdón de Dios o vivir con más confianza en la justicia de Cristo? ¿Qué paso concreto debes dar?</p>
+    <p class="ejemplo">Ejemplo 1: “Necesito dejar de esconder una falta delante de Dios; hoy quiero confesarla con sinceridad y pedirle un corazón renovado”.</p>
+    <p class="ejemplo">Ejemplo 2: “Debo dejar de vivir bajo culpa permanente y aceptar con fe que Cristo sí puede limpiarme y restaurarme completamente”.</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Actividad guiada:</strong><br/>
+      1) El maestro pide que todos guarden un momento de silencio para pensar en un área donde necesitan arrepentimiento y restauración.<br/>
+      2) Luego, quienes deseen, expresan una frase breve comenzando con: “Señor, hoy quiero volver a ti en…” o “Señor, gracias porque tu perdón alcanza…”.<br/>
+      3) El maestro cierra con una oración general pidiendo sensibilidad al Espíritu Santo, verdadero arrepentimiento y una experiencia viva del perdón y la justicia de Cristo.</p>
+    <p class="ejemplo">Ejemplo 1: “Señor, hoy quiero volver a ti en mi manera de pensar y en las decisiones que he tomado lejos de tu voluntad”.</p>
+    <p class="ejemplo">Ejemplo 2: “Señor, gracias porque tu perdón alcanza incluso aquello que me avergüenza y tú puedes hacerme comenzar de nuevo”.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal final</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Durante esta semana, dedica cada día un momento para examinar tu corazón delante de Dios, confesar con sinceridad cualquier falta que el Espíritu Santo traiga a tu mente y agradecer conscientemente por el manto de justicia de Cristo.</p>
+    <p class="ejemplo">Ejemplo 1: “Voy a terminar cada día haciendo una breve oración de examen espiritual, pidiendo perdón y renovación”.</p>
+    <p class="ejemplo">Ejemplo 2: “Cada mañana voy a recordar en oración que no vivo cubierto por mi propia justicia, sino por la justicia perfecta de Jesús”.</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad grupal:</strong><br/>
+      El maestro invita a todo el grupo a construir oralmente una declaración final. Cada participante aporta una frase breve que empiece con: “Como grupo queremos vivir…”. Luego el maestro une las ideas y todos repiten la declaración final juntos.</p>
+    <p class="ejemplo">Ejemplo 1: “Como grupo queremos vivir con un corazón arrepentido, sensible a la voz de Dios y dispuesto a volver a él”.</p>
+    <p class="ejemplo">Ejemplo 2: “Como grupo queremos vivir confiando en el perdón de Cristo y revestidos cada día con su justicia”.</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='none';
+      document.getElementById(id).style.display='block';
+    }
+    function mostrarDetalle(id){
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none');
+      document.getElementById(id).style.display='block';
+    }
+    function volverInicio(){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='block';
+    }
+    function ocultarTodo(){
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none');
+    }
+  </script>
+</body>
+</html>
